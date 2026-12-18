@@ -324,7 +324,10 @@
   document.getElementById('replay')?.addEventListener('click', replay);
   document.getElementById('skip')?.addEventListener('click', skip);
   window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') skip();
+    if (e.key !== 'Escape') return;
+    // Panel açıksa Esc önce onu kapatır.
+    if (location.hash.length > 1) location.hash = '';
+    else skip();
   });
 
   // ----------------------------------------------------------------- Başlat
