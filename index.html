@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yakup — kişisel site</title>
+  <meta name="description" content="Yakup'un kişisel sitesi.">
+  <meta name="theme-color" content="#05060a">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Sahne: ASCII karakterlerle çizilen 3B giriş animasyonu -->
+  <canvas id="stage" role="img"
+          aria-label="Gün batımında, sonbahar ağaçlarıyla çevrili uzun bir yolda karlı dağlara doğru yürüyüp kaybolan bir figür. Zamanla mevsimler döner: gece olur, kar yağar, bahar gelir, yaz olur."></canvas>
+
+  <div class="no-webgl-note" hidden>
+    Bu tarayıcı WebGL2 desteklemiyor; giriş animasyonu gösterilemiyor.
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Ana sayfa">yakup<span>_</span></a>
+    <nav aria-label="Ana menü">
+      <a href="#projeler">projeler</a>
+      <a href="#yazilar">yazılar</a>
+      <a href="#iletisim">iletişim</a>
+    </nav>
+  </header>
+
+  <!-- ✎ Metinleri kendine göre düzenle -->
+  <main class="hero">
+    <section class="card" aria-labelledby="title">
+      <p class="eyebrow">// merhaba, ben</p>
+      <h1 id="title">Yakup</h1>
+      <p class="lead">Flutter, yapay zeka ve uygulama büyümesi üzerine üretiyorum.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projeler">Projelere bak</a>
+        <a class="btn" href="#iletisim">Merhaba de</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="controls">
+    <button id="skip" class="ghost" type="button" aria-label="Animasyonu atla">atla<span class="kbd">&nbsp;[esc]</span></button>
+    <button id="replay" class="ghost" type="button" aria-label="Animasyonu yeniden oynat">↻ tekrar</button>
+  </footer>
+
+  <script src="js/shaders.js"></script>
+  <script src="js/runner.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

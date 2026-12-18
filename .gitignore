@@ -1,0 +1,6 @@
+# Sitede kullanılmayan eski denemeler yayınlanmasın
+archive/
+assets/
+tools/
+js/photo-data.js
+.DS_Store
